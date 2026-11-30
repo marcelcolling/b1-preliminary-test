@@ -6,6 +6,6 @@
  * CLASSES:  the list of classes students can choose from.
  */
 window.B1_CONFIG = {
-  ENDPOINT: "PASTE_YOUR_APPS_SCRIPT_URL_HERE",
+  ENDPOINT: "https://script.google.com/macros/s/AKfycbylKjucTHNr69yp1IHtYNCAGvenCQifPBizC3e9vRSQRjqsdY2x1bMqg-wiLHKAoDUL/exec",
   CLASSES: ["B1 - Seg. 14h"]
 };
