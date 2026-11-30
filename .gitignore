@@ -1,0 +1,7 @@
+# Never publish the answer key or teacher files
+*.gs
+*Units1-10.md
+COMO_CONFIGURAR.md
+node_modules/
+.DS_Store
+Thumbs.db
